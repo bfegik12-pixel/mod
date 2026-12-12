@@ -1,0 +1,11 @@
+{
+  "item.elemental_magic.fire_tome": "Книга Огня",
+  "item.elemental_magic.ice_tome": "Книга Льда",
+  "item.elemental_magic.lightning_tome": "Книга Молнии",
+  "key.categories.elemental_magic": "Магия стихий",
+  "key.elemental_magic.ability0": "Способность 1 (Z)",
+  "key.elemental_magic.ability1": "Способность 2 (X)",
+  "key.elemental_magic.ability2": "Способность 3 (C)",
+  "key.elemental_magic.ability3": "Способность 4 (V)",
+  "key.elemental_magic.ability4": "Способность передвижения (F)"
+}

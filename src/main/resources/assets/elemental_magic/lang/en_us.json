@@ -1,0 +1,11 @@
+{
+  "item.elemental_magic.fire_tome": "Tome of Fire",
+  "item.elemental_magic.ice_tome": "Tome of Ice",
+  "item.elemental_magic.lightning_tome": "Tome of Lightning",
+  "key.categories.elemental_magic": "Elemental Magic",
+  "key.elemental_magic.ability0": "Ability 1 (Z)",
+  "key.elemental_magic.ability1": "Ability 2 (X)",
+  "key.elemental_magic.ability2": "Ability 3 (C)",
+  "key.elemental_magic.ability3": "Ability 4 (V)",
+  "key.elemental_magic.ability4": "Movement ability (F)"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "elemental_magic:lightning_tome" } ] },
+    { "rolls": { "min": 3, "max": 6 }, "entries": [ { "type": "minecraft:item", "name": "minecraft:experience_bottle" } ] }
+  ]
+}

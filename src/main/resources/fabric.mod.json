@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "elemental_magic",
+  "version": "${version}",
+  "name": "Elemental Magic",
+  "description": "Магия Огня, Льда и Молнии. Найди святилище, прочти Книгу Стихии и открой 5 способностей (Z X C V F).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.elemental.magic.ElementalMagic"],
+    "client": ["com.elemental.magic.client.ElementalMagicClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
